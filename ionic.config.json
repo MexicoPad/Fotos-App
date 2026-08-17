@@ -1,0 +1,7 @@
+{
+  "name": "Fotos-App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

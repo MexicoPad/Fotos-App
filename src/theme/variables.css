@@ -1,0 +1,8 @@
+:root {
+  --ion-color-primary: #F5A623;
+  --ion-color-primary-rgb: 245, 166, 35;
+  --ion-color-primary-contrast: #000000;
+  --ion-color-primary-contrast-rgb: 0, 0, 0;
+  --ion-color-primary-shade: #D4881A;
+  --ion-color-primary-tint: #FCC96A;
+}
